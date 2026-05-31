@@ -1,0 +1,21 @@
+{
+  "name": "structured-rag",
+  "version": "0.1.0",
+  "description": "结构化 RAG 检索系统——保留知识的逻辑链、隐藏联系与对弈张力。3 个 skill 覆盖知识库搭建、查询、关联探索。输出结构化上下文格式，支持下游 skill/MCP 链式调用。",
+  "author": {
+    "name": "Cowork 黑客松项目",
+    "url": ""
+  },
+  "homepage": "",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "rag",
+    "knowledge-graph",
+    "structured-retrieval",
+    "knowledge-base",
+    "connection-discovery",
+    "tension-detection",
+    "structured-rag",
+    "deep-research"
+  ]
+}

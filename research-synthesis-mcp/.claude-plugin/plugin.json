@@ -1,0 +1,23 @@
+{
+  "name": "research-synthesis",
+  "version": "0.2.0",
+  "description": "研究综合插件——在结构化知识库之上做模式发现、假设生成与对立辩论、验证路径指引。4 个 skill 覆盖从数据到可验证结论的完整推理链。依赖 structured-rag 插件提供数据层。",
+  "author": {
+    "name": "Cowork 黑客松项目"
+  },
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "research",
+    "hypothesis-generation",
+    "debate",
+    "evidence-synthesis",
+    "verification",
+    "multi-agent",
+    "structured-rag",
+    "concession-discipline",
+    "frame-lock-detection",
+    "multi-perspective-analysis",
+    "interpretation-constraints",
+    "qualitative-research"
+  ]
+}
